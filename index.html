@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot - Colegio Santísimo Rosario de Monteros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="bot-avatar">🤖</div>
+                <div class="header-text">
+                    <h1>Asistente Virtual</h1>
+                    <p>Colegio Santísimo Rosario - Monteros, Tucumán</p>
+                </div>
+                <div class="status-indicator"></div>
+            </div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-avatar">🤖</div>
+                <div class="message-content">
+                    <p>¡Hola! Soy el asistente virtual del Colegio Santísimo Rosario de Monteros. Estoy aquí para ayudarte con información sobre nuestro colegio y la hermosa ciudad de Monteros, Tucumán. ¿En qué puedo ayudarte hoy?</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p>El asistente está escribiendo...</p>
+        </div>
+
+        <div class="quick-actions">
+            <button class="quick-btn" onclick="sendQuickMessage('Información del colegio')">
+                📚 Info del Colegio
+            </button>
+            <button class="quick-btn" onclick="sendQuickMessage('Horarios')">
+                🕐 Horarios
+            </button>
+            <button class="quick-btn" onclick="sendQuickMessage('Inscripciones')">
+                📝 Inscripciones
+            </button>
+            <button class="quick-btn" onclick="sendQuickMessage('Turismo en Monteros')">
+                🏞️ Turismo
+            </button>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="messageInput" placeholder="Escribe tu mensaje aquí..." autocomplete="off">
+            <button id="sendButton">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M2 21L23 12L2 3V10L17 12L2 14V21Z" fill="currentColor"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
